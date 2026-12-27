@@ -1,7 +1,7 @@
 {
   "qq_number": "354594046",
   "group_number": "118469630",
-  "updated_at": "2026-12-27T08:30:19+00:00",
+  "updated_at": "2026-12-27T11:34:28+00:00",
   "skins": [
     {
       "name": "sallyloving 「刘亦菲主题定制」动态",
@@ -176,6 +176,12 @@
       "file": "冬天快乐.bdi",
       "thumb": "冬天快乐.bdi_py_26_light_thumb.png",
       "full": "冬天快乐.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "sallyloving 「冬天快乐」动态",
+      "file": "冬天快乐脆.bdi",
+      "thumb": "冬天快乐脆.bdi_py_26_light_thumb.png",
+      "full": "冬天快乐脆.bdi_py_26_light_thumb.png"
     }
   ]
 }
